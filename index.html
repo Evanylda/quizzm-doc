@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>QUIZZ DES MEDICAMENTS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PAGE D'ACCUEIL -->
+    <div id="accueil" class="page">
+        <h1>BIENVENUE SUR LE QUIZZ DES MEDICAMENTS.<br> ÊTES-VOUS PRÊTS ?</h1>
+        <img src="medicament.jpg.jpeg" alt="Médicaments" class="image-accueil">
+        <div id="btnStart">OUI !</div>
+    </div>
+
+    <!-- PAGE QUIZ -->
+    <div id="quiz" class="page" style="display:none;">
+        <h2 id="question"></h2>
+        <img id="imageQuestion" src="" alt="Image question" class="image-question">
+
+        <div class="reponses">
+            <div class="colonne gauche">
+                <div class="reponse" onclick="verifierReponse(0)"></div>
+                <div class="reponse" onclick="verifierReponse(1)"></div>
+            </div>
+            <div class="colonne droite">
+                <div class="reponse" onclick="verifierReponse(2)"></div>
+                <div class="reponse" onclick="verifierReponse(3)"></div>
+            </div>
+        </div>
+
+        <p id="resultat"></p>
+        <p id="explication"></p>
+
+        <div id="suivant" onclick="questionSuivante()">Suivant</div>
+    </div>
+
+    <!-- PAGE SCORE FINAL -->
+   <div id="scoreFinal" class="page" style="display:none;">
+		<h2>VOTRE SCORE FINAL EST :</h2>
+		<p id="scoreTexte"></p>
+		<img src="score.jpg.jpeg" alt="Résultat" class="image-score">
+	</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

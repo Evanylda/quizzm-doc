@@ -1,0 +1,98 @@
+/* Fond général */
+body {
+    background-color: #FFF9C4; /* jaune pastel */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Pages */
+.page {
+    padding: 30px;
+}
+
+/* Image accueil */
+.image-accueil {
+    width: 600px;
+    margin: 20px 0;
+}
+
+/* Bouton OUI en cercle vert */
+#btnStart {
+    background-color: green;
+    color: white;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    margin: 20px auto;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Question en rouge */
+#question {
+    color: red;
+}
+
+/* Image question */
+.image-question {
+    width: 500px;
+    margin: 15px 0;
+}
+
+/* Bloc des réponses */
+.reponses {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Colonnes */
+.colonne {
+    display: flex;
+    flex-direction: column;
+    margin: 0 20px;
+}
+
+/* Réponses */
+.reponse {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* Texte résultat et explication */
+#resultat {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#explication {
+    margin-top: 10px;
+}
+
+/* Bouton suivant */
+#suivant {
+    background-color: green;
+    color: white;
+    width: 100px;
+    padding: 10px;
+    margin: 20px auto;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+/* Score final */
+#scoreTexte {
+    font-size: 24px;
+    font-weight: bold;
+}
+.image-score {
+    width: 600px;
+    margin-top: 20px;
+}
